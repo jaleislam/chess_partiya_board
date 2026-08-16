@@ -1,0 +1,32 @@
+{
+  "games": [
+    {
+      "id": "g2",
+      "userId": "u_demo",
+      "opponent": "Nərmin Qasımova",
+      "myColor": "b",
+      "moves": [
+        "d4",
+        "d5",
+        "c4"
+      ]
+    },
+    {
+      "id": "g3",
+      "userId": "u_demo",
+      "opponent": "Rəşad Əliyev",
+      "myColor": "w",
+      "moves": [
+        "e4",
+        "c5",
+        "Nf3",
+        "d6",
+        "d4",
+        "cxd4",
+        "Nxd4",
+        "Nf6",
+        "Nc3"
+      ]
+    }
+  ]
+}
