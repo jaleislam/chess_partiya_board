@@ -52,12 +52,6 @@ partiya-app/
             └── ErrorBoundary.jsx → hər iki feature-də istifadə olunur
 ```
 
-**Məntiq:** hər feature (`auth`, `games`) öz komponentlərini, öz API/hook
-qatını daşıyır və bir-birinə bilmədən işləyir. Yalnız iki şey **ortaq**dır və
-ona görə `app/` və `shared/`-da yaşayır: qlobal state (`PartiyaStore`, çünki
-hər iki feature ona baxır) və vizual/struktur baxımdan iki feature-də də
-təkrarlanan komponentlər (`Board`, `Field`, `ErrorBoundary`).
-
 ## Sessiya və token (səhifə yenilənəndə qorunma)
 
 Login uğurlu olan kimi sadə bir "token" yaradılır (`tok_istifadəçiId_vaxt_təsadüfi`)
@@ -171,9 +165,6 @@ const { state, dispatch } = useStore();
 dispatch({ type: "CREATE_GAME", opponent: "Elvin", myColor: "w" });
 ```
 
-**Diqqət:** state yalnız brauzer yaddaşındadır (React state) — səhifə
-yenilənəndə sıfırlanır. Heç bir `localStorage`/backend istifadə olunmayıb,
-çünki bu, demo/nümunə məqsədlidir.
 
 ### Auth axını
 
@@ -194,23 +185,10 @@ $accent: #a24444;
 ```
 
 Seçicilər `&` ilə iç-içə yazılıb (məs. `.tab { &.active { ... } }`), sinif
-adları isə JSX-dəki ilə eynidir — komponentlərə toxunmadan stil dəyişə bilərsən.
+adları isə JSX-dəki ilə eynidir
 
-**Layout:** `display: flex` əsas metoddur (CSS Grid yalnız şahmat lövhəsinin
-8×8 xanə quruluşu üçün saxlanılıb, çünki grid buna daha təbii uyğun gəlir).
-Ölçülər mümkün olan yerdə **faizlə** verilib (`width: 100%`, `flex: 1 1 auto`,
-`piece-badge` 70% və s.) ki, komponentlər konteynerin ölçüsünə görə özü
-uyğunlaşsın, sabit piksel az yerdə qalsın.
+## DEMO LINK-https://chess-partiya-board.vercel.app/login
 
-## Şahmat fiqurları (imza elementi)
 
-Fiqurlar unicode simvol yox, öz çəkdiyimiz kiçik SVG ikonlardır
-(`Board.jsx` içində `PIECE_ICON`). Ağ fiqur açıq fon + tünd ikon, qara fiqur
-tünd fon + açıq ikon — beləliklə fon rənginin nə olduğundan asılı olmayaraq
-həmişə aydın oxunur.
 
-## Asılılıqlar
 
-- `react`, `react-dom`
-- `lucide-react` — interfeys ikonları (Crown, Mail, Lock və s.)
-- `sass` (dev) — `.scss` faylını compile etmək üçün, Vite avtomatik istifadə edir
