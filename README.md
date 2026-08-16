@@ -187,7 +187,7 @@ $accent: #a24444;
 Seçicilər `&` ilə iç-içə yazılıb (məs. `.tab { &.active { ... } }`), sinif
 adları isə JSX-dəki ilə eynidir
 
-## DEMO LINK-https://chess-partiya-board.vercel.app/login
+## DEMO LINK-https://chess-partiya-board.vercel.app/
 
 
 
